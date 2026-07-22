@@ -1,0 +1,9 @@
+{
+  "sender_name": "Your Name",
+  "sender_email": "your_email@gmail.com",
+  "linkedin_profile": "https://www.linkedin.com/in/your-profile",
+  "portfolio_link": "https://drive.google.com/your-portfolio-link",
+  "default_subject": "Application for {job_title} - {sender_name}",
+  "default_resume_path": "resumes/resume.pdf",
+  "email_template": "Hi {hiring_team},\n\nI am writing to express my strong interest in the {job_title} role at {company}.\n\nHere is a quick summary of my background:\n- {skill_1}\n- {skill_2}\n- {skill_3}\n\nPortfolio & Links:\n• Portfolio: {portfolio_link}\n• LinkedIn: {linkedin_profile}\n\nI have attached my resume for your review. I look forward to connecting!\n\nBest regards,\n{sender_name}\n{sender_email}"
+}

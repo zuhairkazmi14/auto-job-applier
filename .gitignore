@@ -1,0 +1,21 @@
+# Secrets & Environment Variables
+.env
+
+# Custom Config Overrides (Keep config.example.json tracked)
+config.json
+
+# Resume files with personal info (Keep resumes/README.md tracked)
+resumes/*.pdf
+*.pdf
+
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
